@@ -1,0 +1,59 @@
+{
+  "dataset_name": "DRISHTI-Controlled-UAV-Georef-Benchmark-v1",
+  "is_synthetic_benchmark": true,
+  "notes": "Controlled synthetic UAV survey frames for evaluating pinhole georeferencing accuracy against known checkpoint coordinates.",
+  "samples": [
+    {
+      "sample_id": "EVAL-FRAME-01",
+      "image_width_px": 1280,
+      "image_height_px": 720,
+      "processing_time_ms": 38.4,
+      "uav_metadata": {
+        "sensor_lat": 26.1850,
+        "sensor_lon": 91.7450,
+        "sensor_alt_m": 120.0,
+        "yaw_deg": 0.0,
+        "pitch_deg": -90.0,
+        "roll_deg": 0.0,
+        "focal_length_mm": 24.0,
+        "sensor_width_mm": 36.0
+      },
+      "ground_truth_objects": [
+        { "object_class": "person", "bbox": [610, 330, 660, 390], "true_lat": 26.18500, "true_lon": 91.74498 },
+        { "object_class": "vehicle", "bbox": [780, 290, 900, 360], "true_lat": 26.18508, "true_lon": 91.74541 },
+        { "object_class": "building", "bbox": [300, 140, 480, 280], "true_lat": 26.18529, "true_lon": 91.74449 }
+      ],
+      "predicted_objects": [
+        { "object_class": "person", "confidence": 0.91, "bbox": [614, 332, 664, 388] },
+        { "object_class": "vehicle", "confidence": 0.88, "bbox": [785, 292, 904, 358] },
+        { "object_class": "building", "confidence": 0.94, "bbox": [304, 144, 476, 278] }
+      ]
+    },
+    {
+      "sample_id": "EVAL-FRAME-02",
+      "image_width_px": 1280,
+      "image_height_px": 720,
+      "processing_time_ms": 41.2,
+      "uav_metadata": {
+        "sensor_lat": 11.5520,
+        "sensor_lon": 76.1360,
+        "sensor_alt_m": 100.0,
+        "yaw_deg": 0.0,
+        "pitch_deg": -90.0,
+        "roll_deg": 0.0,
+        "focal_length_mm": 24.0,
+        "sensor_width_mm": 36.0
+      },
+      "ground_truth_objects": [
+        { "object_class": "building", "bbox": [550, 260, 720, 410], "true_lat": 11.55204, "true_lon": 76.13599 },
+        { "object_class": "damaged_infrastructure", "bbox": [400, 460, 560, 580], "true_lat": 11.55174, "true_lon": 76.13573 },
+        { "object_class": "person", "bbox": [680, 340, 720, 400], "true_lat": 11.55198, "true_lon": 76.13610 }
+      ],
+      "predicted_objects": [
+        { "object_class": "building", "confidence": 0.89, "bbox": [554, 262, 718, 408] },
+        { "object_class": "damaged_infrastructure", "confidence": 0.85, "bbox": [405, 462, 558, 576] },
+        { "object_class": "person", "confidence": 0.83, "bbox": [682, 342, 722, 398] }
+      ]
+    }
+  ]
+}

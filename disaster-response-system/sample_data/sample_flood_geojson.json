@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "name": "Brahmaputra_Sector4_Sample_Flood_Zones",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "FZ-01",
+        "name": "North Riverfront Critical Inundation Zone (Sample)",
+        "risk_level": "Critical",
+        "estimated_depth_m": 1.8,
+        "is_demo_data": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [91.7385, 26.1820],
+          [91.7515, 26.1820],
+          [91.7525, 26.1890],
+          [91.7395, 26.1895],
+          [91.7385, 26.1820]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "FZ-02",
+        "name": "Bharalu Lowland Buffer Flood Zone (Sample)",
+        "risk_level": "High",
+        "estimated_depth_m": 0.9,
+        "is_demo_data": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [91.7440, 26.1775],
+          [91.7565, 26.1775],
+          [91.7575, 26.1830],
+          [91.7450, 26.1830],
+          [91.7440, 26.1775]
+        ]]
+      }
+    }
+  ]
+}

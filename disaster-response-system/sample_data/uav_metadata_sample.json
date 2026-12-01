@@ -1,0 +1,18 @@
+{
+  "mission_code": "MSN-2026-001",
+  "platform": "Quadrotor-UAV-Surveyor (Sample Telemetry)",
+  "sensor_lat": 26.1850,
+  "sensor_lon": 91.7450,
+  "sensor_alt_m": 120.0,
+  "yaw_deg": 12.5,
+  "pitch_deg": -88.0,
+  "roll_deg": 0.4,
+  "camera_intrinsics": {
+    "model": "FullFrame-24mm-Demo",
+    "focal_length_mm": 24.0,
+    "sensor_width_mm": 36.0,
+    "image_width_px": 1280,
+    "image_height_px": 720
+  },
+  "is_sample_telemetry": true
+}
